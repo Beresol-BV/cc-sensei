@@ -1,0 +1,9 @@
+{
+  "name": "cc-sensei",
+  "version": "0.1.0",
+  "description": "Claude Code workflow health check. Scans your project's CLAUDE.md, memory, skills, hooks, MCP, and agents to score your setup and propose actionable improvements.",
+  "author": {
+    "name": "Victor Sole",
+    "email": "victor@beresol.eu"
+  }
+}
