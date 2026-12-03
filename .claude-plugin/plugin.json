@@ -1,11 +1,12 @@
 {
   "name": "cc-sensei",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Claude Code workflow health check. Scans your project's CLAUDE.md, memory, skills, hooks, MCP, and agents to score your setup and propose actionable improvements.",
   "author": {
     "name": "Victor Solé",
     "email": "victor@beresol.eu"
   },
   "homepage": "https://github.com/Beresol-BV/cc-sensei",
-  "repository": "https://github.com/Beresol-BV/cc-sensei"
+  "repository": "https://github.com/Beresol-BV/cc-sensei",
+  "license": "MIT"
 }

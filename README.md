@@ -63,3 +63,7 @@ claude --plugin-dir ./cc-sensei
 ## Author
 
 Victor Solé, [Beresol](https://beresol.eu). Built with Claude Code for Claude Code users.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
