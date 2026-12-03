@@ -40,22 +40,26 @@ Claude Code workflow health check. Scans your project's Claude Code configuratio
 
 ## Installation
 
-Add to your project's `.claude/settings.json`:
+In Claude Code:
 
-```json
-{
-  "plugins": [
-    "/path/to/cc-sensei"
-  ]
-}
+```
+/plugin marketplace add Beresol-BV/cc-sensei
+/plugin install cc-sensei@cc-sensei
 ```
 
-Or run Claude Code with:
+On Claude Code 2.1.275 or later, one line does both:
+
+```
+/plugin install cc-sensei --marketplace Beresol-BV/cc-sensei
+```
+
+To try it without installing it:
 
 ```bash
-claude --plugin-dir /path/to/cc-sensei
+git clone https://github.com/Beresol-BV/cc-sensei.git
+claude --plugin-dir ./cc-sensei
 ```
 
 ## Author
 
-Victor Sole (Beresol) -- Built with Claude Code for Claude Code users.
+Victor Solé, [Beresol](https://beresol.eu). Built with Claude Code for Claude Code users.

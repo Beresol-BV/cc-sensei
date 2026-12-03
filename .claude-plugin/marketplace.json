@@ -1,0 +1,17 @@
+{
+  "name": "cc-sensei",
+  "description": "CC Sensei, a Claude Code plugin by Beresol.",
+  "owner": {
+    "name": "Beresol BV",
+    "url": "https://beresol.eu"
+  },
+  "plugins": [
+    {
+      "name": "cc-sensei",
+      "source": "./",
+      "version": "0.1.1",
+      "description": "Claude Code workflow health check. Scans your project's CLAUDE.md, memory, skills, hooks, MCP, and agents to score your setup and propose actionable improvements.",
+      "homepage": "https://github.com/Beresol-BV/cc-sensei"
+    }
+  ]
+}
